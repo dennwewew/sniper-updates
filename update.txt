@@ -1,4 +1,4 @@
-4
-C161933C5DE2D19B1FB65BAE94941860D5AC65ED849AFBCE092B00A0787565E5
-wyUbHJJMsDSDLBD31ubhr56eY+k+7ZFnokqtzPo1XBPGqKvSMXxcxA5t0gBT0dJIciS+MTp9JWv7I0HIo/tshQ==
-Refreshes page 1 by itself, so new items show up sooner. Never goes to page 2. No more getting stuck on the buy screen, and far fewer wrong items opened.
+5
+2FE7335FCDFF8E845C56ED1BEE5AD39869AB55EB9EB14BED9E6DDBD3202545A8
+XrS7xH7MLGnAlGQx4MZlu8oNbTy+0+pxzZyd9gCacvs68lDRJLuE2qeSc4twreuiL2dMTsaOZV4BAolKSa7iMw==
+No more pauses: it refreshes page 1 nonstop and checks one item per game picture.
