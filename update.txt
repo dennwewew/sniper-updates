@@ -1,4 +1,4 @@
-5
-2FE7335FCDFF8E845C56ED1BEE5AD39869AB55EB9EB14BED9E6DDBD3202545A8
-XrS7xH7MLGnAlGQx4MZlu8oNbTy+0+pxzZyd9gCacvs68lDRJLuE2qeSc4twreuiL2dMTsaOZV4BAolKSa7iMw==
-No more pauses: it refreshes page 1 nonstop and checks one item per game picture.
+7
+BE87A1C673DAA790FB85EABC6DF32FCDAAAFBD970B20A0B08EC897A87473D1A3
+fWlJba0lE7FyS3CpKKvgBv7qqVewiACB4b9v39pBVgeudO8k5Ai+We3tHkUKK0SHpMSMwXD3Y4QGCK+zyDsVXw==
+Refreshes page 1 twice as often and buys faster. On small screens, like a remote desktop, Roblox sits in the middle of the frame: pick size S.
