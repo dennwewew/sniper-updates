@@ -1,4 +1,4 @@
-7
-BE87A1C673DAA790FB85EABC6DF32FCDAAAFBD970B20A0B08EC897A87473D1A3
-fWlJba0lE7FyS3CpKKvgBv7qqVewiACB4b9v39pBVgeudO8k5Ai+We3tHkUKK0SHpMSMwXD3Y4QGCK+zyDsVXw==
-Refreshes page 1 twice as often and buys faster. On small screens, like a remote desktop, Roblox sits in the middle of the frame: pick size S.
+8
+57A4E51234D023762AB8078173A3EC52BF304FB808C2DB68A866ACA093CF8B92
+INfYEDKOjczHbFeWDivPWtExygVzbGp1EkjSOiX0jrVLMPZOR/QBbYUC1u3iQO+Qk5SHbvepu7B//azTkeLCjA==
+No more pauses when the game misses a click, and the chat shows how long one refresh really takes.
