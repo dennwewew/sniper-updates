@@ -1,4 +1,4 @@
-3
-6F328219F4E31FDB0E85AFBD421D6E9A08C2AFDDB107FF27C5244E971CDC96B8
-uawyvIuciZRUBG9W8w3tmL0kNo/NXt6jiEzKsRwiFGbGQ5Q+NKRK6FyzZ3hpBPapYwZKdRlHFS80gCK92KQ7uA==
-The sniper updates itself from now on. Bought items only count when they really arrive in your inventory.
+4
+C161933C5DE2D19B1FB65BAE94941860D5AC65ED849AFBCE092B00A0787565E5
+wyUbHJJMsDSDLBD31ubhr56eY+k+7ZFnokqtzPo1XBPGqKvSMXxcxA5t0gBT0dJIciS+MTp9JWv7I0HIo/tshQ==
+Refreshes page 1 by itself, so new items show up sooner. Never goes to page 2. No more getting stuck on the buy screen, and far fewer wrong items opened.
