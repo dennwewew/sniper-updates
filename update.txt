@@ -1,4 +1,4 @@
-8
-57A4E51234D023762AB8078173A3EC52BF304FB808C2DB68A866ACA093CF8B92
-INfYEDKOjczHbFeWDivPWtExygVzbGp1EkjSOiX0jrVLMPZOR/QBbYUC1u3iQO+Qk5SHbvepu7B//azTkeLCjA==
-No more pauses when the game misses a click, and the chat shows how long one refresh really takes.
+9
+18A680805B869986735DD27281F37E7849606A85A168E0F334A20458E212509A
+SO60xWa2SGoGpbg4KZRPtPLc+9+O8wtDP085siAdaUHClxwVeGS4ndXeffYPzkSMC/WvB221/+2G/JVpQ9aykg==
+New: click an item's icon to set how many to buy at most. Discord tells you when it stops or waits. Goes through the items faster.
